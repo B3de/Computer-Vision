@@ -1,0 +1,1 @@
+"""ScanWell webcam pose prototype."""

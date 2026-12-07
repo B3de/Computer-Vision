@@ -1,0 +1,7 @@
+# Python 3.12 (64-bit). Install only one OpenCV distribution: contrib includes cv2.
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+# MediaPipe dependencies: avoid resolver backtracking through NumPy-2-only releases.
+jax==0.7.1
+jaxlib==0.7.1
